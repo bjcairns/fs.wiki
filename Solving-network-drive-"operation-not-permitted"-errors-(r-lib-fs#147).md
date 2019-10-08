@@ -42,4 +42,4 @@ or put that line in your `.Rprofile` to set it permanently.
 
 ### Updates
 
-I will try to keep this up to date with both [r-lib/fs@master](https://github.com/r-lib/fs/tree/master) and the latest CRAN version of fs (certainly whenever I update fs). And of course, this solution will not fix your problem if `normalizePath(msutWork = TRUE)` does not return the path you need.
+I will try to keep this up to date with both [r-lib/fs@master](https://github.com/r-lib/fs/tree/master) and the latest CRAN version of fs (certainly whenever I update fs). And of course, this solution will not fix your problem if `normalizePath(mustWork = TRUE)` does not return the path you need.
